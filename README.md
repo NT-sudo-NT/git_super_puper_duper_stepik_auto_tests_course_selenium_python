@@ -1,2 +1,2 @@
-# git_stepik_auto_tests_course_selenium_python
+# git_super_puper_duper_stepik_auto_tests_course_selenium_python
 Home works for course
